@@ -1,0 +1,22 @@
+ID: #B-1 
+
+Summery: "Copy Link" button missing in Facebook deskop web version
+
+Description: "Copy Link" button has being anavailable for deskop web version on Facebook site 
+
+Steps to Reproduce:
+
+1. Open facebook.com site
+2. Log in with valid user account
+3. Choose any post available on the feed.
+4. Click on the "burger button" on the left up side of the post.
+5. Scroll down drop down menu.
+
+Actual Result: The "copy link" button is not available in the drop down menu
+
+Expected Result: "copy link" button should be in drop down menu.
+
+Environment: production, google chrome, windows 11
+
+Severity: Medium
+Priority: High
