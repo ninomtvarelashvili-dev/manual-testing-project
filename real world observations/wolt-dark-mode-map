@@ -1,0 +1,29 @@
+ID: B-2
+
+Summary: In "wWlt" application, when Dark Mode is enabled in android, the map doesn't show buildings correctly.
+
+Description: In "Wolt" application, when the user writes down their address and wants to pin the address correctly on the map,
+the map doesn't distinguish between the buildings and landmarks, only roads are distinguished. 
+
+Steps to reproduce:
+1. Open "Wolt" application on android system.
+2. Log in the app with valid account.
+3. Select the button on the top "Choose your location" and click it
+4. "choose your location" pop-ups
+5. Select the "Add new address" button
+6. Click and "Set location on a map" button at the bottom of the screen
+7. The application opens the map.
+
+Actual result: On the opened map, the buildings and landmarks are indistinguished from each other.
+
+Expected Result: The landmarks, buildings and roads should be distinguished from each other on the map in both Dark and Light Modes.
+
+Priority: High
+
+Severity: Minor
+
+Environment:
+App version: Wolt 26.14.3;
+Device: Samsung Galaxy S25 ultra;
+OS: android version:16;
+Theme: Dark Mode enabled
